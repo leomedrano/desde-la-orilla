@@ -37,7 +37,7 @@ section[id] { scroll-margin-top: 1rem; }
 nav { display: flex; align-items: center; flex-wrap: wrap; column-gap: clamp(.75rem, 2.2vw, 2rem); row-gap: .5rem; }
 nav a { font-size: .9rem; font-weight: 700; text-decoration: none; }
 .participate-link { color: var(--accent); }
-.lead { padding-top: clamp(2rem, 4.5vw, 4.3rem); }
+.lead { padding-top: clamp(1.6rem, 3.5vw, 3.5rem); }
 .section-label, .eyebrow { color: var(--accent); font-size: .76rem; font-weight: 800; letter-spacing: .105em; text-transform: uppercase; }
 .section-label { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.2rem; }
 .section-label::after { content: ""; flex: 1; border-top: 1px solid var(--line); }
@@ -45,8 +45,8 @@ nav a { font-size: .9rem; font-weight: 700; text-decoration: none; }
 .hero-visual { position: relative; min-height: 100%; }
 .hero-visual img { height: 100%; width: 100%; object-fit: cover; object-position: 55% center; }
 .hero-visual figcaption { position: absolute; inset: auto 0 0; padding: 1.1rem 1.2rem .65rem; color: white; font-size: .8rem; background: linear-gradient(transparent, #101a15e6); }
-.hero-content { align-self: center; padding: clamp(1.65rem, 4vw, 4rem); }
-.hero h1 { font-size: clamp(2.55rem, 5.1vw, 5.15rem); letter-spacing: -.064em; margin-block: .65rem 1rem; }
+.hero-content { align-self: center; padding: clamp(1.65rem, 3.5vw, 3.5rem); }
+.hero h1 { font-size: clamp(2.55rem, 4.2vw, 4.5rem); letter-spacing: -.055em; margin-block: .65rem 1rem; }
 .hero .summary { color: #304437; margin: 0 0 1.4rem; }
 .button { display: inline-flex; align-items: center; min-height: 45px; padding: .65rem 1rem; background: var(--forest); color: white; text-decoration: none; font-weight: 700; font-size: .9rem; border: 1px solid transparent; }
 .button:hover { color: white; background: #275640; }
@@ -121,7 +121,7 @@ dialog figcaption { margin: .6rem 0; text-align: center; }
   .masthead { padding-block: 1rem; }
   .brand img { width: 46px; height: 46px; }
   .hero, .news, .context, .participate { grid-template-columns: 1fr; }
-  .hero-visual img { aspect-ratio: 4/3; }
+  .hero-visual img { aspect-ratio: 16/10; }
   .hero-content { padding: 1.35rem; }
   .river { flex-direction: column; align-items: start; }
   .river .button { align-self: start; }
